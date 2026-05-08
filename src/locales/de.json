@@ -1,0 +1,80 @@
+{
+  "site": {
+    "name": "Website Template",
+    "tagline": "Modernes Vue-Template für schnelle, mehrsprachige Websites"
+  },
+  "nav": {
+    "home": "Start",
+    "about": "Über uns",
+    "services": "Angebote",
+    "blog": "Blog",
+    "events": "Events",
+    "contact": "Kontakt"
+  },
+  "footer": {
+    "imprint": "Impressum",
+    "privacy": "Datenschutz",
+    "copyright": "© {year} Website Template. Alle Rechte vorbehalten."
+  },
+  "locale": {
+    "switcher": "Sprache wählen"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Vue 3 · TypeScript · Tailwind v4",
+      "title": "Ein Template für moderne Websites.",
+      "subtitle": "SSG, mehrsprachig, KI-gestütztes Design – sofort einsatzbereit.",
+      "cta": "Loslegen"
+    }
+  },
+  "services": {
+    "subtitle": "Was wir bauen – von Landingpages bis zu mehrsprachigen Event-Plattformen."
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Notizen zu Vue, Tailwind, KI-Tooling und alltäglichen Web-Themen.",
+    "empty": "Noch keine Posts veröffentlicht."
+  },
+  "events": {
+    "title": "Events",
+    "subtitle": "Kommende Veranstaltungen und Workshops.",
+    "empty": "Aktuell sind keine Events geplant."
+  },
+  "contact": {
+    "title": "Kontakt",
+    "subtitle": "Schreib uns – wir antworten in der Regel innerhalb von 24 Stunden.",
+    "form": {
+      "name": "Name",
+      "email": "E-Mail",
+      "subject": "Betreff",
+      "message": "Nachricht",
+      "send": "Senden",
+      "sending": "Wird gesendet…"
+    },
+    "errors": {
+      "name": "Bitte gib deinen Namen an (mindestens 2 Zeichen).",
+      "email": "Bitte gib eine gültige E-Mail-Adresse an.",
+      "subject": "Bitte gib einen Betreff an.",
+      "message": "Bitte schreib eine Nachricht (mindestens 10 Zeichen)."
+    },
+    "success": {
+      "title": "Nachricht gesendet",
+      "body": "Danke! Wir melden uns in Kürze bei dir."
+    },
+    "error": {
+      "body": "Senden fehlgeschlagen. Bitte versuche es später erneut oder schreib uns direkt per E-Mail."
+    }
+  },
+  "cookie": {
+    "title": "Hinweis zur Datenverarbeitung",
+    "body": "Wir verwenden Plausible Analytics – ohne Cookies, ohne Profilbildung, ohne IP-Speicherung.",
+    "learnMore": "Mehr im Datenschutz",
+    "accept": "Einverstanden",
+    "decline": "Ablehnen"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "subtitle": "Die angeforderte Seite existiert nicht.",
+    "backHome": "Zurück zur Startseite"
+  }
+}

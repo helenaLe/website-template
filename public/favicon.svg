@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>
+    .mark { stroke: #0f172a; }
+    @media (prefers-color-scheme: dark) {
+      .mark { stroke: #f8fafc; }
+    }
+  </style>
+  <rect class="mark" x="3" y="3" width="26" height="26" rx="6" stroke-width="2" />
+  <path class="mark" d="M10 12 L13 22 L16 14 L19 22 L22 12" stroke-width="2" />
+</svg>

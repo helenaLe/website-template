@@ -1,0 +1,80 @@
+{
+  "site": {
+    "name": "Website Template",
+    "tagline": "A modern Vue template for fast, multilingual websites"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "blog": "Blog",
+    "events": "Events",
+    "contact": "Contact"
+  },
+  "footer": {
+    "imprint": "Imprint",
+    "privacy": "Privacy",
+    "copyright": "© {year} Website Template. All rights reserved."
+  },
+  "locale": {
+    "switcher": "Choose language"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Vue 3 · TypeScript · Tailwind v4",
+      "title": "A template for modern websites.",
+      "subtitle": "SSG, multilingual, AI-assisted design — ready to ship.",
+      "cta": "Get started"
+    }
+  },
+  "services": {
+    "subtitle": "What we build — from landing pages to multilingual event platforms."
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Notes on Vue, Tailwind, AI tooling, and everyday web topics.",
+    "empty": "No posts published yet."
+  },
+  "events": {
+    "title": "Events",
+    "subtitle": "Upcoming events and workshops.",
+    "empty": "No events scheduled at the moment."
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Drop us a line — we usually reply within 24 hours.",
+    "form": {
+      "name": "Name",
+      "email": "E-mail",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send",
+      "sending": "Sending…"
+    },
+    "errors": {
+      "name": "Please enter your name (at least 2 characters).",
+      "email": "Please enter a valid e-mail address.",
+      "subject": "Please enter a subject.",
+      "message": "Please write a message (at least 10 characters)."
+    },
+    "success": {
+      "title": "Message sent",
+      "body": "Thanks! We'll get back to you shortly."
+    },
+    "error": {
+      "body": "Sending failed. Please try again later or e-mail us directly."
+    }
+  },
+  "cookie": {
+    "title": "Privacy notice",
+    "body": "We use Plausible Analytics — no cookies, no profiling, no IP storage.",
+    "learnMore": "Learn more in our Privacy",
+    "accept": "Got it",
+    "decline": "Decline"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "subtitle": "The page you requested does not exist.",
+    "backHome": "Back to home"
+  }
+}

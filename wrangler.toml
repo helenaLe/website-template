@@ -1,0 +1,8 @@
+# Cloudflare Pages config.
+# Used by `wrangler pages deploy` for direct CLI deploys.
+# If you use the Cloudflare Pages git integration (configured in the dashboard),
+# this file is optional — env vars and build commands are configured there.
+
+name = "website-template"
+compatibility_date = "2026-05-08"
+pages_build_output_dir = "dist"
